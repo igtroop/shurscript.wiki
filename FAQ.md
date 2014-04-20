@@ -1,3 +1,5 @@
+***
+
 # #general
 ## #nofunciona
 ### ¿Por qué no me funciona el script?
@@ -94,3 +96,5 @@ Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado 
 4. **Recarga** la página
 5. Agranda la consola para que se vean todos los mensajes, haz una **captura de pantalla** y envíanosla
  * _**No publiques** la captura de pantalla ya que puede contener tu APIKey. En su lugar, envíala por MP a xus0, TheBronx o Fritanga_
+
+***
