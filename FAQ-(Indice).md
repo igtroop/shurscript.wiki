@@ -1,0 +1,23 @@
+***
+# #general
+## #nofunciona
+*  [¿Por qué no me funciona el script?](https://github.com/TheBronx/shurscript/wiki/FAQ#por-qu%C3%A9-no-me-funciona-el-script)
+* [¿Hay tormenta en el servidor cloud de shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#hay-tormenta-en-el-servidor-cloud-de-shurscript)
+
+## #como
+* [¿Cómo personalizo las opciones de shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-personalizo-las-opciones-de-shurscript)
+* [¿Cómo activo o desactivo una funcionalidad del script?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-activo-o-desactivo-una-funcionalidad-del-script)
+
+## #reportar
+* [¿Cómo enviar un reporte de error desde shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-enviar-un-reporte-de-error-desde-shurscript)
+[¿Cómo mostrar la consola para ver errores?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-mostrar-la-consola-para-ver-errores)
+
+# #modulos
+## #donde
+* [¿Dónde está el modo noche?](https://github.com/TheBronx/shurscript/wiki/FAQ#d%C3%B3nde-est%C3%A1-el-modo-noche)
+
+## #como
+* [¿Cómo evito que se me notifique de las menciones?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-evito-que-se-me-notifique-de-las-menciones)
+* [¿Por qué no me oculta/resalta hilos por palabras clave?](https://github.com/TheBronx/shurscript/wiki/FAQ#por-qu%C3%A9-no-me-ocultaresalta-hilos-por-palabras-clave)
+
+***
