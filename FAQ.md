@@ -70,6 +70,21 @@ Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado 
 5. Agranda la consola para que se vean todos los mensajes, haz una **captura de pantalla** y envíanosla
  * _**No publiques** la captura de pantalla ya que puede contener tu APIKey. En su lugar, envíala por MP a xus0, TheBronx o Fritanga_
 
+## #colabora
+### ¿Puedo sugerir una funcionalidad?
+
+¡Claro! El desarrollo de shurscript se basa en las funcionalidades que sus usuarios sugieren y votan en el [UserVoice](https://shurscript.uservoice.com) que tenemos disponible.
+
+Si te gustaría que implementásemos alguna funcionalidad, sugiérela y trata de promoverla a otros usuarios para que la voten. Si la funcionalidad está entre las más votadas y es viable de ejecutar, la tomaremos en cuenta y trataremos que esté disponible en futuras versiones.
+
+### ¿Puedo hacer una contribución al shurscript?
+
+Si te encanta el trabajo que realizamos y deseas contribuir económicamente al mantenimiento de la infraestructura cloud que utilizamos y, de paso, pagarnos una merecida cerveza, puedes aportar un par de euros a modo de donación desde nuestra [página de colaboraciones](http://shurscript.org/colabora) y dejarnos si lo crees conveniente, un mensaje de agradecimiento que quedará para la posteridad.
+
+### ¿Puedo desarrollar mis propios módulos para shurscript?
+
+En este momento, shurscript está desarrollado siguiendo una estructura modular que permite que cualquier persona con conocimientos de Javascript/jQuery, CSS y HTML pueda desarrollar sus propios módulos. Tenemos disponible una plantilla y funciones helpers para que el desarrollo sea lo más fácil posible. Si estás interesado en colaborar en la programación, ¡ponte en contacto con nosotros y te diremos por donde empezar!
+
 # #modulos
 ## #donde
 ### ¿Dónde está el modo noche?
