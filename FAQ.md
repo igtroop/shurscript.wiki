@@ -38,7 +38,9 @@ Has de dirigirte a dicho panel de preferencias y desde allí, realizar las funci
 ## #donde
 ### ¿Dónde está el modo noche?
 
-Pending
+El modo noche ha sido retirado de shurscript desde la versión 0.20.4 (estable) en adelante, motivado por su pobre funcionamiento. Debido a que el script ha de cargarse al final de toda la carga de la web, sufríamos un ticking por el cual el foro se veía en su color original medio segundo y de nuevo en modo noche, una acción muy molesta.
+
+**Para recuperar esta funcionalidad**, no obstante, puedes instalar el complemento de navegador Stylish para [Firefox](https://addons.mozilla.org/es/firefox/addon/stylish/) o [Chrome](https://addons.mozilla.org/es/firefox/addon/stylish/) y añadir el [skin de modo noche](http://userstyles.org/styles/84703/forocoches-dark-style-2-0) que utilizábamos en shurscript y así recuperar la funcionalidad óptima.
 
 ## #como
 ### ¿Cómo evito que se me notifique de las menciones?
