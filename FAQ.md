@@ -1,0 +1,62 @@
+# #general
+## #nofunciona
+### ¿Por qué no me funciona el script?
+> **TL;DR: Reinstala el script. Si no funciona tras reinstalar, reinstala la extensión e instala el script de nuevo. Si sigue sin funcionar, lee las últimas páginas del [hilo oficial](http://shurscript.org/hilo) y si no encuentras la solución, reporta el problema detalladamente.**
+
+En primer lugar, queremos advertirte que shurscript es un script desarrollado en Javascript que utiliza una extensión para cargarse en ForoCoches. Esto hace que sea "cross-browser" y por tanto, puede dar lugar a incompatibilidades en algunos navegadores, versiones y/o extensiones, por lo que que shurscript no funcione por muchas causas.
+
+La forma más frecuente de que shurscript no funcione suele ser un fallo en el desarrollo que posiblemente hayamos corregido ya o un problema con la extensión de tu navegador, por lo que lo más sencillo y generalmente efectivo, es reinstalar el script.
+
+Para reinstalar el script, instálalo de nuevo pulsando en el enlace de la versión estable o desarrollo que encontrarás en la [página principal](http://shurscript.org/), dependiendo de cual estuvieses utilizando anteriormente.
+
+Si esta solución no funciona, prueba a realizar el mismo procedimiento pero esta vez, elimina de tu navegador la extensión (TamperMonkey, GreaseMonkey, Scriptish...), cierra y vuelve a abrir el navegador, reinstala la extensión e instala el script de nuevo.
+
+Si tras reinstalar el script y/o la extensión el script continúa sin funcionar, **revisa las últimas páginas del [hilo oficial](http://shurscript.org/hilo)** y si no encuentras solución, reporta el fallo a los desarrolladores en ese mismo hilo indicando tu navegador, la extensión que utilizas y los procedimientos que has realizado.
+
+### ¿Hay tormenta en el servidor cloud de shurscript?
+
+Que llueva, que llueva, la virgen de la cueva.
+
+## #como
+### ¿Cómo personalizo las opciones de shurscript?
+
+Puesto que _shurscript_ es un conjunto de módulos con múltiples opciones de personalización y para facilitar en todo lo posible su utilización, hay disponible un panel de preferencias desde el que se centralizan todas las opciones.
+
+Para abrir el panel de preferencias de shurscript, has de pulsar sobre el botón de shurscript situado en la parte superior derecha del foro, justo debajo del logo de ForoCoches.
+
+> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/preferencias.png)**_
+
+### ¿Cómo activo o desactivo una funcionalidad del script?
+
+Todos los módulos están agrupados y se activan, desactivan y configuran desde el panel de preferencias de shurscript.
+
+Has de dirigirte a dicho panel de preferencias y desde allí, realizar las funciones tal como se indica en la imagen siguiente.
+
+> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/modulos.png)**_
+
+# #modulos
+## #donde
+### ¿Dónde está el modo noche?
+
+Pending
+
+## #como
+### ¿Cómo evito que se me notifique de las menciones?
+
+Por defecto, _shurscript_ te notifica cuando se envía un mensajes que contiene tu nombre usuario, por ejemplo, si tu usuario de ForoCoches es "pole", _shurscript_ te notificará cada vez que alguien diga la palabra "pole".
+
+Puedes desactivar esta función y hacer que shurscript solo te notifique cuando alguien te cite en un mensaje. Para ello, debes:
+
+1. Abrir las preferencias de shurscript
+2. Desplegar las opciones del módulo "Notificador de citas o menciones"
+3. Desmarcar la casilla correspondiente.
+
+> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/menciones_desactivar.png)**_
+
+### ¿Por qué no me oculta/resalta hilos por palabras clave?
+
+Si el módulo "Filtrado de hilos" no funciona como debería pues a pesar de haber añadido palabras clave para ocultar o resaltar hilos no se están aplicando las reglas, comprueba lo siguiente:
+
+1. Que la casilla "Avanzado: Usar [expresión regular](http://es.wikipedia.org/wiki/Expresi%C3%B3n_regular) en las palabras clave" está desmarcada
+2. Que estás separando las palabras clave con comas y no con otro signo de puntuación
+3. Que en la vista del subforo hay hilos que contienen dichas palabras claves en su título.
