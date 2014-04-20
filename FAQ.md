@@ -114,4 +114,10 @@ Si el módulo "Filtrado de hilos" no funciona como debería pues a pesar de habe
 2. Que estás separando las palabras clave con comas y no con otro signo de puntuación
 3. Que en la vista del subforo hay hilos que contienen dichas palabras claves en su título.
 
+### ¿Cómo muestro un hilo que previamente he ocultado?
+
+Si has ocultado un hilo manualmente y deseas que vuelva a aparecer en la lista de hilos de un subforo, has de desplegar el panel de hilos ocultos ubicado justo encima de la lista de hilos y chinchetas de dicho subforo. Una vez el panel esté desplegado, pulsamos en el icono de roto2 del hilo que sacará un botón para volver a mostrarlo.
+
+> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/mostrarhilo.png)**_
+
 ***
