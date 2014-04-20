@@ -11,7 +11,9 @@ Para reinstalar el script, instálalo de nuevo pulsando en el enlace de la versi
 
 Si esta solución no funciona, prueba a realizar el mismo procedimiento pero esta vez, elimina de tu navegador la extensión (TamperMonkey, GreaseMonkey, Scriptish...), cierra y vuelve a abrir el navegador, reinstala la extensión e instala el script de nuevo.
 
-Si tras reinstalar el script y/o la extensión el script continúa sin funcionar, **revisa las últimas páginas del [hilo oficial](http://shurscript.org/hilo)** y si no encuentras solución, reporta el fallo a los desarrolladores en ese mismo hilo indicando tu navegador, la extensión que utilizas y los procedimientos que has realizado.
+Si tras reinstalar el script y/o la extensión el script continúa sin funcionar, prueba las siguientes soluciones frecuentes:
+
+* Si estás utilizando Chrome, generalmente el script tarda en funcionar tras instalarlo, esto es, posiblemente tenga que descargar ciertas dependencias y hasta que este proceso no finalice, no aparecerá en ForoCoches. Si acabas de instalarlo, espera unos minutos.
 
 ### ¿Hay tormenta en el servidor cloud de shurscript?
 
