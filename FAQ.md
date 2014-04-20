@@ -17,7 +17,17 @@ Si tras reinstalar el script y/o la extensión el script continúa sin funcionar
 
 ### ¿Hay tormenta en el servidor cloud de shurscript?
 
-Que llueva, que llueva, la virgen de la cueva.
+Parte de las funcionalidades de shurscript están respaldadas por un servidor cloud que nos ayuda a ciertas tareas como la sincronización de preferencias entre dispositivos y navegadores. Este servidor, debe ser accesible por el equipo y nada debe interferir en su tráfico, pues de lo contrario, el script podría no funcionar.
+
+Si te ha aparecido un mensaje de error avisándote de que algo puede no funcionar en el servidor de shurscript **una vez**, haz caso omiso, habrá sido algo temporal.
+
+Si el problema persiste y aparece el mensaje constantemente o con mucha frecuencia, comprueba que:
+
+* No utilizas un software de VPN o un Proxy que pueda estar interceptando algunas peticiones PUT (si no sabes lo que es, probablemente no lo utilices)
+* El puerto 8080 es accesible por tu equipo y no está siendo bloqueado por tu router, firewall u otras aplicaciones
+ * Puedes comprobar si el puerto 8080 es accesible desde tu equipo visitando [esta página web](http://portquiz.net:8080/).
+
+Si tras estas comprobaciones el error persiste, reinstala el script y si tras ello continúa, deja constancia del problema en el [hilo oficial](http://shurscript.org/hilo).
 
 ## #como
 ### ¿Cómo personalizo las opciones de shurscript?
@@ -65,12 +75,22 @@ Si el módulo "Filtrado de hilos" no funciona como debería pues a pesar de habe
 2. Que estás separando las palabras clave con comas y no con otro signo de puntuación
 3. Que en la vista del subforo hay hilos que contienen dichas palabras claves en su título.
 
-## #consola
-### ¿Cómo mostrar la consola para ver errores?
-Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de ![](http://static.shurscript.org/img/roto2.gif) Shurscript eso es que algo está fallando con el script. Para averiguar qué es hay que abrir la consola de javascript:  
+## #reportar
 
-1. Abre la página de Forocoches en la que esté fallando el script
-2. Pulsa **F12** (si F12 no funciona, prueba Ctrl+Shift+i)
+### ¿Cómo enviar un reporte de error desde shurscript?
+
+Hemos implementado una utilidad para el reporte de errores desde el propio script, pero únicamente servirá si este está en ejecución. Utiliza esta utilidad para hacernos llegar de una forma automatizada pequeños fallos o bugs que encuentres relacionados con algunos módulos o uso general del script.
+
+Para enviar un reporte de error desde shurscript, has de desplegar las preferencias y acceder a la pestaña: "Reporte de error" desde la cual tendrás rellenos ciertos campos relativos a tu navegador, el registro del script y tu usuario. **Debes añadir un reporte lo más claro y detallado posible** y enviarnos haciendo uso del botón correspondiente, este reporte.
+
+Si necesitamos más información, contactaremos contigo por MP.
+
+### ¿Cómo mostrar la consola para ver errores?
+Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de ![](http://static.shurscript.org/img/roto2.gif) shurscript, ni el contador de menciones... probablemente algo falle con el script. Con el fin de que podamos investigar este suceso, deberás enviarnos algo de información que aparece en la consola de Javascript de tu navegador:  
+
+1. Abre la página de ForoCoches en la que esté fallando el script
+2. Pulsa la tecla **F12** (si F12 no funciona, prueba con la combinación Ctrl+Shift+i)
 3. Selecciona la pestaña "Consola"
 4. **Recarga** la página
-5. Agranda la consola para que se vean todos los mensajes, haz **captura de pantalla** y envíanosla _Nota: no publiques la captura de pantalla ya que puede contener tu API Key, envíanosla por MP o email_
+5. Agranda la consola para que se vean todos los mensajes, haz una **captura de pantalla** y envíanosla
+ * _**No publiques** la captura de pantalla ya que puede contener tu APIKey. En su lugar, envíala por MP a xus0, TheBronx o Fritanga_
