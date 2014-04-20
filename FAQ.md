@@ -62,3 +62,13 @@ Si el módulo "Filtrado de hilos" no funciona como debería pues a pesar de habe
 1. Que la casilla "Avanzado: Usar [expresión regular](http://es.wikipedia.org/wiki/Expresi%C3%B3n_regular) en las palabras clave" está desmarcada
 2. Que estás separando las palabras clave con comas y no con otro signo de puntuación
 3. Que en la vista del subforo hay hilos que contienen dichas palabras claves en su título.
+
+## #consola
+### ¿Cómo mostrar la consola para ver errores?
+Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de [](http://static.shurscript.org/img/roto2.gif) Shurscript eso es que algo está fallando con el script. Para averiguar qué es hay que abrir la consola de javascript:  
+
+1. Abre la página de Forocoches en la que esté fallando el script
+2. Pulsa **F12** (si F12 no funciona, prueba Ctrl+Shift+i)
+3. Selecciona la pestaña "Consola"
+4. **Recarga** la página
+5. Agranda la consola para que se vean todos los mensajes, haz **captura de pantalla** y envíanosla _Nota: no publiques la captura de pantalla ya que puede contener tu API Key, envíanosla por MP o email_
