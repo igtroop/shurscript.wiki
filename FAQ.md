@@ -67,7 +67,7 @@ Si el módulo "Filtrado de hilos" no funciona como debería pues a pesar de habe
 
 ## #consola
 ### ¿Cómo mostrar la consola para ver errores?
-Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de [](http://static.shurscript.org/img/roto2.gif) Shurscript eso es que algo está fallando con el script. Para averiguar qué es hay que abrir la consola de javascript:  
+Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de ![](http://static.shurscript.org/img/roto2.gif) Shurscript eso es que algo está fallando con el script. Para averiguar qué es hay que abrir la consola de javascript:  
 
 1. Abre la página de Forocoches en la que esté fallando el script
 2. Pulsa **F12** (si F12 no funciona, prueba Ctrl+Shift+i)
