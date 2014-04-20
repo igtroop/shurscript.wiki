@@ -1,4 +1,7 @@
 ***
+> _**[Ver todas las preguntas más frecuentes](https://github.com/TheBronx/shurscript/wiki/FAQ)**_
+***
+
 # #general
 ## #nofunciona
 *  [¿Por qué no me funciona el script?](https://github.com/TheBronx/shurscript/wiki/FAQ#por-qu%C3%A9-no-me-funciona-el-script)
