@@ -27,5 +27,6 @@
 ## #como
 * [¿Cómo evito que se me notifique de las menciones?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-evito-que-se-me-notifique-de-las-menciones)
 * [¿Por qué no me oculta/resalta hilos por palabras clave?](https://github.com/TheBronx/shurscript/wiki/FAQ#por-qu%C3%A9-no-me-ocultaresalta-hilos-por-palabras-clave)
+* [¿Cómo muestro un hilo que previamente he ocultado?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-muestro-un-hilo-que-previamente-he-ocultado)
 
 ***
