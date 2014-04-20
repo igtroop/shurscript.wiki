@@ -48,6 +48,26 @@ Has de dirigirte a dicho panel de preferencias y desde allí, realizar las funci
 
 > _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/modulos.png)**_
 
+## #reportar
+
+### ¿Cómo enviar un reporte de error desde shurscript?
+
+Hemos implementado una utilidad para el reporte de errores desde el propio script, pero únicamente servirá si este está en ejecución. Utiliza esta utilidad para hacernos llegar de una forma automatizada pequeños fallos o bugs que encuentres relacionados con algunos módulos o uso general del script.
+
+Para enviar un reporte de error desde shurscript, has de desplegar las preferencias y acceder a la pestaña: "Reporte de error" desde la cual tendrás rellenos ciertos campos relativos a tu navegador, el registro del script y tu usuario. **Debes añadir un reporte lo más claro y detallado posible** y enviarnos haciendo uso del botón correspondiente, este reporte.
+
+Si necesitamos más información, contactaremos contigo por MP.
+
+### ¿Cómo mostrar la consola para ver errores?
+Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de ![](http://static.shurscript.org/img/roto2.gif) shurscript, ni el contador de menciones... probablemente algo falle con el script. Con el fin de que podamos investigar este suceso, deberás enviarnos algo de información que aparece en la consola de Javascript de tu navegador:  
+
+1. Abre la página de ForoCoches en la que esté fallando el script
+2. Pulsa la tecla **F12** (si F12 no funciona, prueba con la combinación Ctrl+Shift+i)
+3. Selecciona la pestaña "Consola"
+4. **Recarga** la página
+5. Agranda la consola para que se vean todos los mensajes, haz una **captura de pantalla** y envíanosla
+ * _**No publiques** la captura de pantalla ya que puede contener tu APIKey. En su lugar, envíala por MP a xus0, TheBronx o Fritanga_
+
 # #modulos
 ## #donde
 ### ¿Dónde está el modo noche?
@@ -76,25 +96,5 @@ Si el módulo "Filtrado de hilos" no funciona como debería pues a pesar de habe
 1. Que la casilla "Avanzado: Usar [expresión regular](http://es.wikipedia.org/wiki/Expresi%C3%B3n_regular) en las palabras clave" está desmarcada
 2. Que estás separando las palabras clave con comas y no con otro signo de puntuación
 3. Que en la vista del subforo hay hilos que contienen dichas palabras claves en su título.
-
-## #reportar
-
-### ¿Cómo enviar un reporte de error desde shurscript?
-
-Hemos implementado una utilidad para el reporte de errores desde el propio script, pero únicamente servirá si este está en ejecución. Utiliza esta utilidad para hacernos llegar de una forma automatizada pequeños fallos o bugs que encuentres relacionados con algunos módulos o uso general del script.
-
-Para enviar un reporte de error desde shurscript, has de desplegar las preferencias y acceder a la pestaña: "Reporte de error" desde la cual tendrás rellenos ciertos campos relativos a tu navegador, el registro del script y tu usuario. **Debes añadir un reporte lo más claro y detallado posible** y enviarnos haciendo uso del botón correspondiente, este reporte.
-
-Si necesitamos más información, contactaremos contigo por MP.
-
-### ¿Cómo mostrar la consola para ver errores?
-Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de ![](http://static.shurscript.org/img/roto2.gif) shurscript, ni el contador de menciones... probablemente algo falle con el script. Con el fin de que podamos investigar este suceso, deberás enviarnos algo de información que aparece en la consola de Javascript de tu navegador:  
-
-1. Abre la página de ForoCoches en la que esté fallando el script
-2. Pulsa la tecla **F12** (si F12 no funciona, prueba con la combinación Ctrl+Shift+i)
-3. Selecciona la pestaña "Consola"
-4. **Recarga** la página
-5. Agranda la consola para que se vean todos los mensajes, haz una **captura de pantalla** y envíanosla
- * _**No publiques** la captura de pantalla ya que puede contener tu APIKey. En su lugar, envíala por MP a xus0, TheBronx o Fritanga_
 
 ***
