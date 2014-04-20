@@ -1,4 +1,6 @@
 ***
+> _**[Ir al índice de preguntas más frecuentes](https://github.com/TheBronx/shurscript/wiki/FAQ-(Indice))**_
+***
 
 # #general
 ## #nofunciona
