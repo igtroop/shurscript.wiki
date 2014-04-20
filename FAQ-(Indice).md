@@ -13,7 +13,7 @@
 
 ## #reportar
 * [¿Cómo enviar un reporte de error desde shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-enviar-un-reporte-de-error-desde-shurscript)
-[¿Cómo mostrar la consola para ver errores?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-mostrar-la-consola-para-ver-errores)
+* [¿Cómo mostrar la consola para ver errores?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-mostrar-la-consola-para-ver-errores)
 
 # #modulos
 ## #donde
