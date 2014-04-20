@@ -15,6 +15,11 @@
 * [¿Cómo enviar un reporte de error desde shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-enviar-un-reporte-de-error-desde-shurscript)
 * [¿Cómo mostrar la consola para ver errores?](https://github.com/TheBronx/shurscript/wiki/FAQ#c%C3%B3mo-mostrar-la-consola-para-ver-errores)
 
+## #colabora
+* [¿Puedo sugerir una funcionalidad?](https://github.com/TheBronx/shurscript/wiki/FAQ#puedo-sugerir-una-funcionalidad)
+* [¿Puedo hacer una contribución al shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#puedo-hacer-una-contribuci%C3%B3n-al-shurscript)
+* [¿Puedo desarrollar mis propios módulos para shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#puedo-desarrollar-mis-propios-m%C3%B3dulos-para-shurscript)
+
 # #modulos
 ## #donde
 * [¿Dónde está el modo noche?](https://github.com/TheBronx/shurscript/wiki/FAQ#d%C3%B3nde-est%C3%A1-el-modo-noche)
