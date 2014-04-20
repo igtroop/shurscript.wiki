@@ -19,19 +19,28 @@ Si tras reinstalar el script y/o la extensión el script continúa sin funcionar
 
 * Si estás utilizando Chrome, generalmente el script tarda en funcionar tras instalarlo, esto es, posiblemente tenga que descargar ciertas dependencias y hasta que este proceso no finalice, no aparecerá en ForoCoches. Si acabas de instalarlo, espera unos minutos.
 
-### ¿Hay tormenta en el servidor cloud de shurscript?
+### Oops... Parece que se ha roto alguna pieza en el servidor de Shurscript
+
+_No es posible conectarse con el servidor cloud de Shurscript_
 
 Parte de las funcionalidades de shurscript están respaldadas por un servidor cloud que nos ayuda a ciertas tareas como la sincronización de preferencias entre dispositivos y navegadores. Este servidor, debe ser accesible por el equipo y nada debe interferir en su tráfico, pues de lo contrario, el script podría no funcionar.
 
 Si te ha aparecido un mensaje de error avisándote de que algo puede no funcionar en el servidor de shurscript **una vez**, haz caso omiso, habrá sido algo temporal.
 
-Si el problema persiste y aparece el mensaje constantemente o con mucha frecuencia, comprueba que:
+Si el mensaje persiste, comprueba si el **puerto 8080** es accesible desde tu equipo visitando [esta página web](http://portquiz.net:8080/). Si no te funciona es que tu router o firewall está bloqueando la conexión, y Shurscript no puede funcionar. No hay motivos para bloquear este puerto, modifica la configuración de tu router/firewall.  
+Si por el contrario has podido acceder a esa página, el puerto 8080 no está bloqueado, por tanto alguien está impidiendo el acceso a nuestro servidor por otros motivos, coméntalo en el [hilo oficial de Shurscript](http://shurscript.org/hilo).
 
-* No utilizas un software de VPN o un Proxy que pueda estar interceptando algunas peticiones PUT (si no sabes lo que es, probablemente no lo utilices)
-* El puerto 8080 es accesible por tu equipo y no está siendo bloqueado por tu router, firewall u otras aplicaciones
- * Puedes comprobar si el puerto 8080 es accesible desde tu equipo visitando [esta página web](http://portquiz.net:8080/).
+### ¿Hay tormenta en el servidor cloud de shurscript?
 
-Si tras estas comprobaciones el error persiste, reinstala el script y si tras ello continúa, deja constancia del problema en el [hilo oficial](http://shurscript.org/hilo).
+_Algunas comunicaciones con el servidor cloud de Shurscript no están siendo permitidas_
+
+Parte de las funcionalidades de shurscript están respaldadas por un servidor cloud que nos ayuda a ciertas tareas como la sincronización de preferencias entre dispositivos y navegadores. Este servidor, debe ser accesible por el equipo y nada debe interferir en su tráfico, pues de lo contrario, el script podría no funcionar.
+
+Si te ha aparecido un mensaje de error avisándote de que algo puede no funcionar en el servidor de shurscript **una vez**, haz caso omiso, habrá sido algo temporal.
+
+Si el problema persiste y aparece el mensaje constantemente o con mucha frecuencia, comprueba que no utilizas un software de **VPN o un Proxy** que pueda estar interceptando algunas peticiones PUT (si no sabes lo que es, probablemente no lo utilices). Desactiva cualquier software de este tipo y prueba si funciona el script.
+
+Si no das con el problema deja constancia de lo que has probado y lo que te falla en el [hilo oficial](http://shurscript.org/hilo).
 
 ## #como
 ### ¿Cómo personalizo las opciones de shurscript?
