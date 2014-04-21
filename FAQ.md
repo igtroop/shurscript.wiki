@@ -28,7 +28,7 @@ Parte de las funcionalidades de shurscript están respaldadas por un servidor cl
 Si te ha aparecido un mensaje de error avisándote de que algo puede no funcionar en el servidor de shurscript **una vez**, haz caso omiso, habrá sido algo temporal.
 
 Si el mensaje persiste:
-* Si usas NoScript debes añadir `shurscript.org` a la lista de dominios permitidos. De paso permite también `imgur.com` si no quieres que la subida de imágenes falle ;)
+* Si usas **NoScript** debes añadir `shurscript.org` a la lista de dominios permitidos. De paso permite también `imgur.com` si no quieres que la subida de imágenes falle ;)
 * Comprueba si el **puerto 8080** es accesible desde tu equipo visitando [esta página web](http://portquiz.net:8080/).
   - Si no te funciona es que tu router o firewall está bloqueando la conexión, y Shurscript no puede funcionar. No hay motivos para bloquear este puerto, modifica la configuración de tu router/firewall.  
   - Si por el contrario has podido acceder a esa página, el puerto 8080 no está bloqueado, por tanto alguien está impidiendo el acceso a nuestro servidor por otros motivos, coméntalo en el [hilo oficial de Shurscript](http://shurscript.org/hilo).
