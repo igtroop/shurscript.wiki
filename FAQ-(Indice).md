@@ -5,6 +5,7 @@
 # #general
 ## #nofunciona
 *  [¿Por qué no me funciona el script?](https://github.com/TheBronx/shurscript/wiki/FAQ#por-qu%C3%A9-no-me-funciona-el-script)
+* [Oops... Parece que se ha roto alguna pieza en el servidor de Shurscript](https://github.com/TheBronx/shurscript/wiki/FAQ#oops-parece-que-se-ha-roto-alguna-pieza-en-el-servidor-de-shurscript)
 * [¿Hay tormenta en el servidor cloud de shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#hay-tormenta-en-el-servidor-cloud-de-shurscript)
 
 ## #como
