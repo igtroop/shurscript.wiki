@@ -22,7 +22,7 @@
 * [¿Puedo desarrollar mis propios módulos para shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#puedo-desarrollar-mis-propios-m%C3%B3dulos-para-shurscript)
 
 ## #otros
-* [¿Es seguro shurscript? ¿Está en peligro mi contraseña, datos bancarios y mi ganado?](https://github.com/TheBronx/shurscript/wiki/_preview#es-seguro-shurscript-est%C3%A1-en-peligro-mi-contrase%C3%B1a-datos-bancarios-y-mi-ganado)
+* [¿Es seguro shurscript? ¿Está en peligro mi contraseña, datos bancarios y mi ganado?](https://github.com/TheBronx/shurscript/wiki/FAQ#es-seguro-shurscript-est%C3%A1-en-peligro-mi-contrase%C3%B1a-datos-bancarios-y-mi-ganado)
 
 # #modulos
 ## #donde
