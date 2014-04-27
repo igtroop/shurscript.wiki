@@ -19,7 +19,7 @@ Si tras reinstalar el script y/o la extensión el script continúa sin funcionar
 
 * Si estás utilizando Chrome, generalmente el script tarda en funcionar tras instalarlo, esto es, posiblemente tenga que descargar ciertas dependencias y hasta que este proceso no finalice, no aparecerá en ForoCoches. Si acabas de instalarlo, espera unos minutos.
 
-### ¿No se ha podido contactar con el cloud de shurscript?<a name="hay-tormenta-en-el-servidor-cloud-de-shurscript" />
+### ¿No se ha podido contactar con el cloud de shurscript?<a name="hay-tormenta-en-el-servidor-cloud-de-shurscript" /><a name="oops-parece-que-se-ha-roto-alguna-pieza-en-el-servidor-de-shurscript" />
 _Algunas comunicaciones con el servidor cloud de Shurscript no están siendo permitidas_
 
 Parte de las funcionalidades de shurscript están respaldadas por un servidor cloud que nos ayuda a ciertas tareas como la sincronización de preferencias entre dispositivos y navegadores. Este servidor, debe ser accesible por el equipo y nada debe interferir en su tráfico, pues de lo contrario, el script podría no funcionar.
