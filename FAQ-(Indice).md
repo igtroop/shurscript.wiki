@@ -21,6 +21,9 @@
 * [¿Puedo hacer una contribución al shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#puedo-hacer-una-contribuci%C3%B3n-al-shurscript)
 * [¿Puedo desarrollar mis propios módulos para shurscript?](https://github.com/TheBronx/shurscript/wiki/FAQ#puedo-desarrollar-mis-propios-m%C3%B3dulos-para-shurscript)
 
+## #otros
+* [¿Es seguro shurscript? ¿Está en peligro mi contraseña, datos bancarios y mi ganado?](https://github.com/TheBronx/shurscript/wiki/_preview#es-seguro-shurscript-est%C3%A1-en-peligro-mi-contrase%C3%B1a-datos-bancarios-y-mi-ganado)
+
 # #modulos
 ## #donde
 * [¿Dónde está el modo noche?](https://github.com/TheBronx/shurscript/wiki/FAQ#d%C3%B3nde-est%C3%A1-el-modo-noche)
