@@ -95,7 +95,7 @@ Si estás dudando de la seguridad de _shurscript_, deja que primero te contemos 
 
 Publicamos el código fuente del script íntegro, de tal forma que cualquiera puede verlo, analizarlo y, si quiere, modificarlo y utilizar su propia versión. La mejor forma de comprobar la seguridad del script es acceder al código fuente que alojamos en [GitHub](https://github.com/TheBronx/shurscript/), analizarlo y tomar tu propia decisión.
 
-Diseñamos el script para que solo funcione si el usuario tiene iniciada sesión, es decir, **nunca** verás funcionar _shurscript_ en una pantalla de login. Si esto no es suficiente para introducir tu contraseña estando tranquilo, puedes deshabilitar _shurscript_ desde la extensión del navegador antes de iniciar sesión y habilitarla de nuevo tras ello.
+Diseñamos el script **para que solo funcione en ForoCoches** y además, solo si el usuario tiene iniciada sesión, es decir, **nunca** verás funcionar _shurscript_ en una pantalla de login. Si esto no es suficiente para introducir tu contraseña estando tranquilo, puedes deshabilitar _shurscript_ desde la extensión del navegador antes de iniciar sesión y habilitarla de nuevo tras ello.
 
 Si aún tras leer esto no quedas convencido, te pedimos encarecidamente que, por favor, **no utilices el script** y trates de contactar con el administrador de ForoCoches para que implemente de forma nativa las funcionalidades que _shurscript_ ofrece y, de paso, si tan interesado estás por la seguridad, que implemente SSL.
 
