@@ -1,1 +1,0 @@
-Ya no hay hilo oficial. Ha sido censurado por Electrik.
