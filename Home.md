@@ -1,4 +1,4 @@
-![Shurscript Logo by Fritanga](http://dl.dropboxusercontent.com/u/1066873/shurheading.png)
+![Shurscript Logo by Fritanga](https://raw.githubusercontent.com/igtroop/shurscript/anycloud/images/shurheading.png)
 
   
 .shurscript
@@ -38,7 +38,7 @@ Una vez instalada la extensión para tu navegador simplemente instala _shurscrip
 <br>
 Tras instalar el script, simplemente entra a ForoCoches y el script empezará a funcionar. Para configurar _shurscript_ pulsa en el botón "_shurscript_" y activa/desactiva y configura los módulos que quieras usar. ¡Que lo disfrutes, shur!
 <br>
-![Opciones](http://shurscript.org/img/faq/preferencias.png)<br>
+![Opciones](https://raw.githubusercontent.com/igtroop/shurscript/anycloud/images/preferencias.png)<br>
 
 
 <h2>Contribuye al código</h2>
