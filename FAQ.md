@@ -1,17 +1,17 @@
 ***
-> _**[Ir al índice de preguntas más frecuentes](https://github.com/TheBronx/shurscript/wiki/FAQ-(Indice))**_
+> _**[Ir al índice de preguntas más frecuentes](https://github.com/igtroop/shurscript/wiki/FAQ-(Indice))**_
 ***
 
 # #general
 ## #nofunciona
 ### ¿Por qué no me funciona el script?
-> **TL;DR: Reinstala el script. Si no funciona tras reinstalar, reinstala la extensión e instala el script de nuevo. Si sigue sin funcionar, lee las últimas páginas del [hilo oficial](http://shurscript.org/hilo) y si no encuentras la solución, reporta el problema detalladamente.**
+> **TL;DR: Reinstala el script. Si no funciona tras reinstalar, reinstala la extensión e instala el script de nuevo. Si sigue sin funcionar, mira en la [página oficial](http://igtroop.github.io/shurscript) y si no encuentras la solución, reporta el problema detalladamente.**
 
 En primer lugar, queremos advertirte que shurscript es un script desarrollado en Javascript que utiliza una extensión para cargarse en ForoCoches. Esto hace que sea "cross-browser" y por tanto, puede dar lugar a incompatibilidades en algunos navegadores, versiones y/o extensiones, por lo que que shurscript no funcione por muchas causas.
 
 La forma más frecuente de que shurscript no funcione suele ser un fallo en el desarrollo que posiblemente hayamos corregido ya o un problema con la extensión de tu navegador, por lo que lo más sencillo y generalmente efectivo, es reinstalar el script.
 
-Para reinstalar el script, instálalo de nuevo pulsando en el enlace de la versión estable o desarrollo que encontrarás en la [página principal](http://shurscript.org/), dependiendo de cual estuvieses utilizando anteriormente.
+Para reinstalar el script, instálalo de nuevo pulsando en el enlace de la versión estable o desarrollo que encontrarás en la [página principal](http://igtroop.github.io/shurscript), dependiendo de cual estuvieses utilizando anteriormente.
 
 Si esta solución no funciona, prueba a realizar el mismo procedimiento pero esta vez, elimina de tu navegador la extensión (TamperMonkey, GreaseMonkey, Scriptish...), cierra y vuelve a abrir el navegador, reinstala la extensión e instala el script de nuevo.
 
@@ -29,12 +29,9 @@ Si te ha aparecido un mensaje de error avisándote de que algo puede no funciona
 Si el problema persiste y aparece el mensaje constantemente o con mucha frecuencia, comprueba que:
 
 * No utilizas un software de **VPN o un Proxy** que pueda estar interceptando algunas peticiones PUT (si no sabes lo que es, probablemente no lo utilices). Desactiva cualquier software de este tipo y prueba si funciona el script.
-* Si usas **NoScript** debes añadir `shurscript.org` a la lista de dominios permitidos. De paso permite también `imgur.com` si no quieres que la subida de imágenes falle ;)
-* Comprueba si el **puerto 8080** es accesible desde tu equipo visitando [esta página web](http://portquiz.net:8080/).
-  - Si no te funciona, tu router o firewall está bloqueando la conexión, y shurscript no puede contactar con el servidor. No hay motivos para bloquear este puerto, modifica la configuración de tu router/firewall.  
-  - Si por el contrario has podido acceder a esa página, el puerto 8080 no está bloqueado, por tanto alguien está impidiendo el acceso a nuestro servidor por otros motivos, coméntalo en el [hilo oficial de Shurscript](http://shurscript.org/hilo).
+* Si usas **NoScript** debes añadir la pagina donde tengas instalado el shurscript-server a la lista de dominios permitidos. De paso permite también `imgur.com` si no quieres que la subida de imágenes falle ;)
 
-Si no das con el problema deja constancia de lo que has probado y lo que te falla en el [hilo oficial](http://shurscript.org/hilo).
+Si no das con el problema deja constancia de lo que has probado y lo que te falla en [página oficial](http://igtroop.github.io/shurscript).
 
 ## #como
 ### ¿Cómo personalizo las opciones de shurscript?
@@ -43,7 +40,7 @@ Puesto que _shurscript_ es un conjunto de módulos con múltiples opciones de pe
 
 Para abrir el panel de preferencias de shurscript, has de pulsar sobre el botón de shurscript situado en la parte superior derecha del foro, justo debajo del logo de ForoCoches.
 
-> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/preferencias.png)**_
+> _**[Ver imagen aclaratoria](https://raw.githubusercontent.com/igtroop/shurscript/anycloud/images/faq/preferencias.png)**_
 
 ### ¿Cómo activo o desactivo una funcionalidad del script?
 
@@ -51,7 +48,7 @@ Todos los módulos están agrupados y se activan, desactivan y configuran desde 
 
 Has de dirigirte a dicho panel de preferencias y desde allí, realizar las funciones tal como se indica en la imagen siguiente.
 
-> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/modulos.png)**_
+> _**[Ver imagen aclaratoria](https://raw.githubusercontent.com/igtroop/shurscript/anycloud/images/faq/modulos.png)**_
 
 ## #reportar
 
@@ -64,7 +61,7 @@ Para enviar un reporte de error desde shurscript, has de desplegar las preferenc
 Si necesitamos más información, contactaremos contigo por MP.
 
 ### ¿Cómo mostrar la consola para ver errores?
-Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de ![](http://static.shurscript.org/img/roto2.gif) shurscript, ni el contador de menciones... probablemente algo falle con el script. Con el fin de que podamos investigar este suceso, deberás enviarnos algo de información que aparece en la consola de Javascript de tu navegador:  
+Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado y ejecutándose pero no ves la barra con el icono de ![](https://raw.githubusercontent.com/igtroop/shurscript/anycloud/images/roto2.png) shurscript, ni el contador de menciones... probablemente algo falle con el script. Con el fin de que podamos investigar este suceso, deberás enviarnos algo de información que aparece en la consola de Javascript de tu navegador:  
 
 1. Abre la página de ForoCoches en la que esté fallando el script
 2. Pulsa la tecla **F12** (si F12 no funciona, prueba con la combinación Ctrl+Shift+i)
@@ -79,10 +76,6 @@ Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado 
 ¡Claro! El desarrollo de shurscript se basa en las funcionalidades que sus usuarios sugieren y votan en el [UserVoice](https://shurscript.uservoice.com) que tenemos disponible.
 
 Si te gustaría que implementásemos alguna funcionalidad, sugiérela y trata de promoverla a otros usuarios para que la voten. Si la funcionalidad está entre las más votadas y es viable de ejecutar, la tomaremos en cuenta y trataremos que esté disponible en futuras versiones.
-
-### ¿Puedo hacer una contribución al shurscript?
-
-Si te encanta el trabajo que realizamos y deseas contribuir económicamente al mantenimiento de la infraestructura cloud que utilizamos y, de paso, pagarnos una merecida cerveza, puedes aportar un par de euros a modo de donación desde nuestra [página de colaboraciones](http://shurscript.org/colabora) y dejarnos si lo crees conveniente, un mensaje de agradecimiento que quedará para la posteridad.
 
 ### ¿Puedo desarrollar mis propios módulos para shurscript?
 
@@ -118,7 +111,7 @@ Puedes desactivar esta función y hacer que shurscript solo te notifique cuando 
 2. Desplegar las opciones del módulo "Notificador de citas o menciones"
 3. Desmarcar la casilla correspondiente.
 
-> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/menciones_desactivar.png)**_
+> _**[Ver imagen aclaratoria](https://raw.githubusercontent.com/igtroop/shurscript/anycloud/images/faq/menciones_desactivar.png)**_
 
 ### ¿Por qué no me oculta/resalta hilos por palabras clave?
 
@@ -132,6 +125,6 @@ Si el módulo "Filtrado de hilos" no funciona como debería pues a pesar de habe
 
 Si has ocultado un hilo manualmente y deseas que vuelva a aparecer en la lista de hilos de un subforo, has de desplegar el panel de hilos ocultos ubicado justo encima de la lista de hilos y chinchetas de dicho subforo. Una vez el panel esté desplegado, pulsamos en el icono de roto2 del hilo que sacará un botón para volver a mostrarlo.
 
-> _**[Ver imagen aclaratoria](http://shurscript.org/img/faq/mostrarhilo.png)**_
+> _**[Ver imagen aclaratoria](https://raw.githubusercontent.com/igtroop/shurscript/anycloud/images/faq/mostrarhilo.png)**_
 
 ***
