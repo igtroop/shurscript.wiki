@@ -43,6 +43,6 @@ Tras instalar el script, simplemente entra a ForoCoches y el script empezará a 
 
 <h2>Contribuye al código</h2>
 _shurscript_ está desarrollado de forma modular, de forma que cualquiera puede colaborar escribiendo su propio módulo.<br>
-Todo el código está publicado en Github (ramas `master`, `dev` y `experimental`) de forma que también puedes contribuir revisando errores y mejorando partes ya existentes.<br>
+Todo el código está publicado en Github (ramas `master`, `dev`, `experimental` y `anycloud`) de forma que también puedes contribuir revisando errores y mejorando partes ya existentes.<br>
 
 Por supuesto también puedes colaborar aportando ideas, sugerencias, probando la rama de desarrollo.
