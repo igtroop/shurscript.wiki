@@ -68,7 +68,7 @@ Si el script aparece en GreaseMonkey/TamperMonkey indicando que está instalado 
 3. Selecciona la pestaña "Consola"
 4. **Recarga** la página
 5. Agranda la consola para que se vean todos los mensajes, haz una **captura de pantalla** y envíanosla
- * _**No publiques** la captura de pantalla ya que puede contener tu APIKey. En su lugar, envíala por MP a xus0, TheBronx o Fritanga_
+ * _**No publiques** la captura de pantalla ya que puede contener tu APIKey. En su lugar, envíala por e-mail a la dirección de la [página oficial](http://igtroop.github.io/shurscript).
 
 ## #colabora
 ### ¿Puedo sugerir una funcionalidad?
@@ -86,7 +86,7 @@ En este momento, shurscript está desarrollado siguiendo una estructura modular 
 
 Si estás dudando de la seguridad de _shurscript_, deja que primero te contemos algo: _shurscript_ es el resultado de invertir **muchísimas** horas por parte de mucha gente (desarrolladores, betatesters...), admitimos el apoyo de cualquier desarrollador que quiera sumarse al proyecto, betatesters para probar las funcionalidades y apoyo económico para mantener el servidor. Desarrollamos las funcionalidades que sus usuarios nos hacen llegar, todo con constancia, ganas e ilusión.
 
-Publicamos el código fuente del script íntegro, de tal forma que cualquiera puede verlo, analizarlo y, si quiere, modificarlo y utilizar su propia versión. La mejor forma de comprobar la seguridad del script es acceder al código fuente que alojamos en [GitHub](https://github.com/TheBronx/shurscript/), analizarlo y tomar tu propia decisión.
+Publicamos el código fuente del script íntegro, de tal forma que cualquiera puede verlo, analizarlo y, si quiere, modificarlo y utilizar su propia versión. La mejor forma de comprobar la seguridad del script es acceder al código fuente que alojamos en [GitHub](https://github.com/igtroop/shurscript/), analizarlo y tomar tu propia decisión.
 
 Diseñamos el script **para que solo funcione en ForoCoches** y además, solo si el usuario tiene iniciada sesión, es decir, **nunca** verás funcionar _shurscript_ en una pantalla de login. Si esto no es suficiente para introducir tu contraseña estando tranquilo, puedes deshabilitar _shurscript_ desde la extensión del navegador antes de iniciar sesión y habilitarla de nuevo tras ello.
 
