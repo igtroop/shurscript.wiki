@@ -31,7 +31,7 @@ Si el problema persiste y aparece el mensaje constantemente o con mucha frecuenc
 * No utilizas un software de **VPN o un Proxy** que pueda estar interceptando algunas peticiones PUT (si no sabes lo que es, probablemente no lo utilices). Desactiva cualquier software de este tipo y prueba si funciona el script.
 * Si usas **NoScript** debes añadir la pagina donde tengas instalado el shurscript-server a la lista de dominios permitidos. De paso permite también `imgur.com` si no quieres que la subida de imágenes falle ;)
 
-Si no das con el problema deja constancia de lo que has probado y lo que te falla en [página oficial](http://igtroop.github.io/shurscript).
+Si no das con el problema deja constancia de lo que has probado y lo que te falla en la [página oficial](http://igtroop.github.io/shurscript).
 
 ## #como
 ### ¿Cómo personalizo las opciones de shurscript?
